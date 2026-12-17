@@ -96,14 +96,14 @@ export const projects: Project[] = [
 
   {
     id: 'kiroku',
-    type: 'mern',
+    type: 'fullstack',
     title: 'Kiroku',
     subtitle: 'Anime & Manga',
-    description: 'A full-stack, responsive anime & manga tracking platform built with TypeScript, React 18, Express, and MongoDB, integrating GraphQL (AniList) and REST (MangaDex) APIs.',
+    description: 'A full-stack, responsive anime & manga tracking platform built with Next.js 15, React, TypeScript, Tailwind CSS, Framer Motion, MongoDB, and Recharts, integrating GraphQL (AniList) and REST (MangaDex) APIs.',
     url: 'kirokuvault.vercel.app',
     liveLink: 'https://kirokuvault.vercel.app',
-    techIcons: ['Re', 'Ts', 'Nd', 'Ex', 'Mg', 'Gr', 'R'],
-    floatTags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'TypeScript', 'GraphQL', 'REST APIs'],
+    techIcons: ['Nx', 'Re', 'Ts', 'Tw', 'Fm', 'Mg', 'Gr', 'Rc'],
+    floatTags: ['Next.js 15', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'MongoDB', 'GraphQL', 'Recharts'],
     image: '/projects/kiroku.jpg',
     imageFit: 'contain'
   },
