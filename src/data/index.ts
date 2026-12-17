@@ -104,7 +104,7 @@ export const projects: Project[] = [
     liveLink: 'https://kirokuvault.vercel.app',
     techIcons: ['Re', 'Ts', 'Nd', 'Ex', 'Mg', 'Gr', 'R'],
     floatTags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'TypeScript', 'GraphQL', 'REST APIs'],
-    image: '/projects/kiroku.png',
+    image: '/projects/kiroku.jpg',
     imageFit: 'contain'
   },
   {
